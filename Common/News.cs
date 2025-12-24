@@ -15,7 +15,7 @@ namespace Common
         this.Tag = tag;
         this.Date = date;
         this.Src = src;
-        }
+        } 
     }
 }
 
