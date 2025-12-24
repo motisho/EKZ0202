@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace Common 
+namespace Common
 {
     public class News
     {
@@ -9,13 +9,13 @@ namespace Common
         public DateTime Date { get; set; }
         public string Src { get; set; }
 
-        public News(string name, string tag, DateTime date, string src) 
+        public News(string name, string tag, DateTime date, string src)
         {
-        this.Name = name;
-        this.Tag = tag;
-        this.Date = date;
-        this.Src = src;
-        } 
+            this.Name = name;
+            this.Tag = tag;
+            this.Date = date;
+            this.Src = src;
+        }
     }
 }
 
